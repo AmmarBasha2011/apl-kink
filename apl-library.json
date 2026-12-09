@@ -1,20 +1,20 @@
 {
-  "name": "kink",
-  "package": "kink",
-  "version": "1.0.0",
-  "title": "مكتبة kink — مكتبة kink للغة APL للغة APL",
-  "description": "مكتبة kink للغة APL. كلمات عربية للغة APL تلف حزمة kink.",
-  "entry": "kink_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kink"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kink"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kink"
+ "name": "kink",
+ "package": "kink",
+ "version": "1.0.0",
+ "title": "مكتبة kink للغة APL",
+ "description": "مكتبة kink للغة APL. كلمات عربية للغة APL تلف حزمة kink.",
+ "entry": "kink_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kink"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kink"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kink"
 }
