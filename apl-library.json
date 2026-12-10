@@ -3,7 +3,7 @@
  "package": "kink",
  "version": "1.0.0",
  "title": "مكتبة kink للغة APL",
- "description": "مكتبة kink للغة APL. كلمات عربية للغة APL تلف حزمة kink.",
+ "description": "حقن التبعيات في بايثون بأسماء عربية: قراءة أنواع التلميحات والاختيارية.",
  "entry": "kink_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
